@@ -1,3 +1,5 @@
+# The Gringotts Wiki
+
 Please add useful information about Gringotts that isn't in the main documentation.
 
 What's new and different in Gringotts? See the [changelog](https://github.com/MinecraftWars/Gringotts/blob/master/changelog.md)
