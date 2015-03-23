@@ -1,1 +1,11 @@
-* TODO
+## Check first
+
+* are you on the latest version of Gringotts?
+
+## Towny
+
+### I am unable to create a town even though I have enough money!
+Gringotts will currently not work correctly with Towny if you set the economy.closed_economy in the Towny configuration.
+
+### Money gets lost when there is no town vault / the town vault is full
+Towny doesn't handle the `EconomyResponse` object provided by the Vault API correctly in the case of deposits. This would have to be fixed Towny-side.
