@@ -13,4 +13,4 @@ What's new and different in Gringotts? See the [changelog](https://github.com/Mi
 
 1. read the documentation (see above)
 2. read the [FAQ](https://github.com/MinecraftWars/Gringotts/wiki/FAQ) and [Troubleshooting](https://github.com/MinecraftWars/Gringotts/wiki/Troubleshooting) pages
-3. open an [issue](https://github.com/MinecraftWars/Gringotts/issues)
+3. check the [issues](https://github.com/MinecraftWars/Gringotts/issues) or open a new one
