@@ -9,3 +9,20 @@ Gringotts will currently not work correctly with Towny if you set the economy.cl
 
 ### Money deposits get lost when there is no town vault / the town vault is full.
 Towny doesn't handle the `EconomyResponse` object provided by the Vault API correctly in the case of deposits. This would have to be fixed Towny-side.
+
+## Cauldron
+
+### Error registering MBean
+
+If you get errors on Gringotts startup similar to this:
+
+    [Server thread/ERROR]: Error registering MBean[Ebean:server=Gringotts2]
+    java.security.AccessControlException: access denied ("javax.management.MBeanTrustPermission" "register")
+
+Try adding the following lines to your java.policy file unter <JRE_HOME>/lib/security:
+
+    grant {
+      // JMX Java Management eXtensions
+      permission javax.management.MBeanTrustPermission "register";
+    };
+
