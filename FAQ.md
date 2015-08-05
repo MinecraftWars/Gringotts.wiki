@@ -17,7 +17,7 @@ Set the following permissions to `false` for that world:
 
 ### How do I rename currency items?
 
-Gringotts supports using renamed items as currency, see [how to configure it](https://github.com/MinecraftWars/Gringotts/blob/master/doc/configuration.md#denominations)
+Gringotts supports using renamed items as currency, see [how to configure it](https://github.com/MinecraftWars/Gringotts/blob/master/doc/configuration.md#denominations).
 
 You will need a third-party plugin to create renamed items. Depending on your needs, one of these may work:
 * http://dev.bukkit.org/bukkit-plugins/itemrenamer/
