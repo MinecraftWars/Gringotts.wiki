@@ -17,9 +17,9 @@ Set the following permissions to `false` for that world:
 
 ### How do I rename currency items?
 
-Gringotts supports using renamed items as currency, see [how to configure it](https://github.com/MinecraftWars/Gringotts/blob/master/doc/configuration.md#denominations).
+Gringotts supports using renamed items as currency, see [how to configure it](https://github.com/MinecraftWars/Gringotts/blob/master/doc/configuration.md#denominations). If you add money to an account with `/money` commands or the API, Gringotts creates these and puts them in a player's vault.
 
-You will need a third-party plugin to create renamed items. Depending on your needs, one of these may work:
+Gringotts will not rename regular item drops, for this, you will need a third-party plugin. Depending on your needs, one of these may work:
 * http://dev.bukkit.org/bukkit-plugins/itemrenamer/
 * http://dev.bukkit.org/bukkit-plugins/simple-rename/
 * http://dev.bukkit.org/bukkit-plugins/itemizer-tech/
