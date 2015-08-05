@@ -6,8 +6,8 @@ What's new and different in Gringotts? See the [changelog](https://github.com/Mi
 
 ## Documentation
 
-* [Plugin usage](https://github.com/jastice/Gringotts/blob/master/doc/usage.md)
-* [Configuration](https://github.com/jastice/Gringotts/blob/master/doc/configuration.md)
+* [Plugin usage](https://github.com/MinecraftWars/Gringotts/blob/master/doc/usage.md)
+* [Configuration](https://github.com/MinecraftWars/Gringotts/blob/master/doc/configuration.md)
 
 ## Getting help
 
