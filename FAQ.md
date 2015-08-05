@@ -1,6 +1,6 @@
-### Can you add _feature_?
+### Can you add _[feature]_?
 
-I' m currently only able and willing to do minimum maintenance on Gringotts. So if you want new features, please consider forking Gringotts and implementing them yourself. I will try to help you with any questions you have about the code. If you have a well done pull request (feature is tested and documented) I will happily merge it.
+I' m currently only able and willing to do basic maintenance on Gringotts. So if you want new features, please consider forking Gringotts and implementing them yourself. I will try to help you with any questions you have about the code. If you have a well done pull request (feature is tested and documented) I will happily merge it.
 
 I *might* adapt Gringotts for Sponge API when there is a working implementation.
 
@@ -15,11 +15,11 @@ Set the following permissions to `false` for that world:
 * `gringotts.usevault`
 * `gringotts.command`
 
+### How do I rename currency items?
 
-### Can I rename the items to fit the currency name?
-Not with vanilla Gringotts, but you can use a custom resource pack on your server, or an item renamer plugin.
+Gringotts supports using renamed items as currency, see [how to configure it](https://github.com/MinecraftWars/Gringotts/blob/master/doc/configuration.md#denominations)
 
-
-## misc
-
-* TODO
+You will need a third-party plugin to create renamed items. Depending on your needs, one of these may work:
+* http://dev.bukkit.org/bukkit-plugins/itemrenamer/
+* http://dev.bukkit.org/bukkit-plugins/simple-rename/
+* http://dev.bukkit.org/bukkit-plugins/itemizer-tech/
