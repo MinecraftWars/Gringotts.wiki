@@ -4,7 +4,9 @@
 
 ## General
 
-### Gringotts is laggy, or I am getting `org.gestern.gringotts.GringottsException java.util.concurrent.TimeoutException` on my console
+### Gringotts is laggy
+
+If accessing balance makes the server slow, or you are getting `org.gestern.gringotts.GringottsException java.util.concurrent.TimeoutException` on your console, check these points:
 
 * Are you using an external database? Gringotts accesses its DB on every balance check.
 * Are you using a plugin that does a lot of accesses to player accounts? Gringotts isn't meant for this kind of use case, because it will check player inventory and chests every time.
