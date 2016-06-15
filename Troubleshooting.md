@@ -2,6 +2,13 @@
 
 * are you on the latest version of Gringotts?
 
+## General
+
+### Gringotts is laggy, or I am getting `org.gestern.gringotts.GringottsException java.util.concurrent.TimeoutException` on my console
+
+* Are you using an external database? Gringotts accesses its DB on every balance check.
+* Are you using a plugin that does a lot of accesses to player accounts? Gringotts isn't meant for this kind of use case, because it will check player inventory and chests every time.
+
 ## Towny
 
 ### I am unable to create a town even though I have enough money!
